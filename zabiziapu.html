@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>@zabiziapu - Arina Zhuravskaya</title>
+<meta name="description" content="@zabiziapu: a visual system and video editing for a Belarusian podcast on mental health." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="site.css" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="top-name" href="index.html">Arina Zhuravskaya</a>
+    <nav class="top-links" aria-label="Main">
+      <a href="index.html#work" aria-current="page">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="cv" href="assets/Arina_Zhuravskaya_CV.pdf">CV</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="case">
+  <header class="case-head wrap">
+    <a class="back" href="index.html#work">All work</a>
+    <div class="case-top">
+      <div>
+        <h1>@zabiziapu</h1>
+        <p class="case-lead">A Belarusian podcast on mental health, social issues and relationships. I made the visual system and edited the video.</p>
+      </div>
+      <dl class="meta">
+        <div><dt>Role</dt><dd>Designer and video editor</dd></div>
+        <div><dt>When</dt><dd>Jun - Sep 2023</dd></div>
+        <div><dt>Channels</dt><dd>Instagram, TikTok, YouTube</dd></div>
+        <div><dt>Tools</dt><dd>Figma</dd></div>
+      </dl>
+    </div>
+  </header>
+<div class="wrap"><figure class="fig">
+  <div class="media"><img src="assets/opt/zb-social.webp" alt="Instagram posts of the @zabiziapu podcast" decoding="async" fetchpriority="high" /></div>
+  <figcaption>Posts for Instagram. Figma. <a href="https://www.instagram.com/zabiziapu/" target="_blank" rel="noopener noreferrer">Open @zabiziapu</a></figcaption>
+</figure></div>
+<section class="block wrap">
+  <h2>What I did</h2>
+  <div class="prose">
+    <p class="big">I built a design system in Figma so posts, reels and engagement content stay coherent on a fast editorial calendar.</p>
+    <p>I also edited the podcast video for vertical formats (Reels, TikTok) and for YouTube.</p>
+  </div>
+</section>
+<section class="block wrap">
+  <h2>The idea</h2>
+  <div class="prose">
+    <p class="big">Talk about mental health like a friend speaking honestly, not like a brochure.</p>
+    <p>The visual tone had to be neither clinical nor cute. The content is edutainment in Belarusian.</p>
+  </div>
+</section>
+</main>
+<nav class="case-next" aria-label="More work">
+  <div class="wrap case-next-in">
+    <a class="prev" href="kazki-dla-dzivusi.html"><small>Previous</small><b>Kazki dla Dzivusi</b></a>
+    <a class="next" href="zrabi-ciszej.html"><small>Next</small><b>Zrabi Ciszej</b></a>
+  </div>
+</nav>
+<footer class="contact" id="contact">
+  <div class="wrap contact-in">
+    <h2 class="h2">Get in touch</h2>
+    <a class="contact-mail" href="mailto:arizhuravskaya@gmail.com">arizhuravskaya@gmail.com</a>
+    <div class="contact-links">
+      <a href="https://www.linkedin.com/in/arina-zhurauskaya/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://www.behance.net/arinazhuravs1" target="_blank" rel="noopener noreferrer">Behance</a>
+      <a href="assets/Arina_Zhuravskaya_CV.pdf">CV (PDF)</a>
+      <a href="tel:+48572120478">+48 572 120 478</a>
+    </div>
+    <div class="foot">
+      <span>© 2026 Arina Zhuravskaya, Warsaw</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+<script>
+  // Line under the top bar once the page is scrolled
+  (() => {
+    const top = document.getElementById('top');
+    const on = () => top.classList.toggle('is-stuck', window.scrollY > 8);
+    document.addEventListener('scroll', on, { passive: true }); on();
+  })();
+  // Videos load and play only when they scroll into view
+  (() => {
+    const videos = document.querySelectorAll('video[data-autoplay]');
+    if (!videos.length || !('IntersectionObserver' in window)) return;
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (calm) { videos.forEach((v) => { v.controls = true; }); return; }
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => { if (en.isIntersecting) en.target.play().catch(() => {}); else en.target.pause(); });
+    }, { threshold: 0.35 });
+    videos.forEach((v) => io.observe(v));
+  })();
+</script>
+</body>
+</html>
