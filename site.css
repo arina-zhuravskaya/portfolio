@@ -365,4 +365,11 @@ figcaption a:hover, .prose a:hover { color: var(--accent); }
 .stage.is-pair .browser { width: 100%; }
 .stage.is-pair .browser .screen { aspect-ratio: 4 / 3; }
 @media (max-width: 760px) { .stage.is-pair { grid-template-columns: minmax(0, 1fr); } }
-.browser.is-step .screen { aspect-ratio: 1 / 1; }
+/* Daheim: checkout steps, one large screen per step */
+.steps { display: grid; gap: clamp(32px, 4.5vw, 64px); }
+.step { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: 16px clamp(24px, 4vw, 64px); align-items: start; }
+.step figcaption { position: sticky; top: 88px; }
+.step figcaption b { display: block; font-size: clamp(19px, 1.8vw, 23px); line-height: 1.25; letter-spacing: -0.01em; font-weight: 500; }
+.step figcaption span { display: block; margin-top: 8px; color: var(--muted); font-size: 15.5px; line-height: 1.45; max-width: 30ch; }
+.step .browser .screen { aspect-ratio: 892 / 620; }
+@media (max-width: 860px) { .step { grid-template-columns: minmax(0, 1fr); } .step figcaption { position: static; } }
