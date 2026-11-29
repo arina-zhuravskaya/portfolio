@@ -12,14 +12,14 @@
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
-<header class="top" id="top">
+<header class="top" id="bar">
   <div class="wrap top-in">
     <a class="top-name" href="index.html">Arina Zhuravskaya</a>
     <nav class="top-links" aria-label="Main">
       <a href="index.html#work" aria-current="page">Work</a>
       <a href="index.html#about">About</a>
       <a href="#contact">Contact</a>
-      <a class="cv" href="assets/Arina_Zhuravskaya_CV.pdf">CV</a>
+      <a class="cv" href="assets/Arina_Zhuravskaya_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
     </nav>
   </div>
 </header>
@@ -158,7 +158,7 @@
 <script>
   // Line under the top bar once the page is scrolled
   (() => {
-    const top = document.getElementById('top');
+    const top = document.getElementById('bar');
     const on = () => top.classList.toggle('is-stuck', window.scrollY > 8);
     document.addEventListener('scroll', on, { passive: true }); on();
   })();

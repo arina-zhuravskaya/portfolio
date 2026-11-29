@@ -12,14 +12,14 @@
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
-<header class="top" id="top">
+<header class="top" id="bar">
   <div class="wrap top-in">
     <a class="top-name" href="index.html">Arina Zhuravskaya</a>
     <nav class="top-links" aria-label="Main">
       <a href="index.html#work" aria-current="page">Work</a>
       <a href="index.html#about">About</a>
       <a href="#contact">Contact</a>
-      <a class="cv" href="assets/Arina_Zhuravskaya_CV.pdf">CV</a>
+      <a class="cv" href="assets/Arina_Zhuravskaya_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
     </nav>
   </div>
 </header>
@@ -29,7 +29,7 @@
     <div class="case-top">
       <div>
         <h1>Test assignments</h1>
-        <p class="case-lead">Three test tasks from job applications in 2026. Not client work.</p>
+        <p class="case-lead">Three test tasks from job applications in 2026: a carousel, an event poster with a post, and display banners. Not client work.</p>
       </div>
       <dl class="meta">
         <div><dt>Type</dt><dd>Test assignments</dd></div>
@@ -38,12 +38,8 @@
       </dl>
     </div>
   </header>
-<div class="wrap"><figure class="fig">
-  <div class="media is-strip"><img src="assets/opt/ta-mio-slides.webp" alt="Five dark blue carousel slides with glass shapes" width="2400" height="600" decoding="async" fetchpriority="high" /></div>
-  <figcaption>Instagram carousel, five slides. Figma.</figcaption>
-</figure></div>
 <section class="block wrap">
-  <h2>Instagram carousel</h2>
+  <h2>1. Instagram carousel</h2>
   <div class="prose">
     <p class="big">The brief: a carousel about creative hooks in marketing.</p>
     <p>The brand's weaker post had drifted to a generic, lighter look. I went back to its dark, glossy style and built a small system first.</p>
@@ -53,10 +49,14 @@
     </ul>
   </div>
 </section>
+<div class="wrap after-block"><figure class="fig">
+  <div class="media is-strip"><img src="assets/opt/ta-mio-slides.webp" alt="Five dark blue carousel slides with glass shapes" width="2400" height="600" decoding="async" fetchpriority="high" /></div>
+  <figcaption>Five slides. Figma.</figcaption>
+</figure></div>
 <section class="block wrap">
-  <h2>Event poster and post</h2>
+  <h2>2. Event poster and Instagram post</h2>
   <div class="prose">
-    <p class="big">The brief: a poster and an Instagram post for a fan festival about the film Alien. AI generation was not allowed.</p>
+    <p class="big">The brief: one event, two formats. A poster and an Instagram post for a fan festival about the film Alien. AI generation was not allowed.</p>
     <ul class="decisions">
       <li><b>One idea for both formats</b><span>The motion tracker from the film finds the Alien. Fans recognise it at once.</span></li>
       <li><b>Hand-drawn illustration</b><span>The head is drawn by hand in two tones: bone on black.</span></li>
@@ -64,7 +64,7 @@
     </ul>
   </div>
 </section>
-<section class="sec wrap">
+<section class="sec wrap is-after">
   <div class="media-grid">
 <figure class="fig span-2">
   <div class="media"><img src="assets/opt/ta-alien-sketch.webp" alt="Pencil sketches of the poster and the post layouts" width="1400" height="510" decoding="async" loading="lazy" /></div>
@@ -84,9 +84,14 @@
 </figure>
   </div>
 </section>
-<section class="sec wrap">
-  <div class="sec-head"><h2>Display banners</h2></div>
-  <p class="sec-intro">Three campaigns, each in three sizes: 970 x 250, 300 x 600 and a rectangle.</p>
+<section class="block wrap">
+  <h2>3. Display banners</h2>
+  <div class="prose">
+    <p class="big">The brief: banners for three campaigns, each in three sizes.</p>
+    <p>970 x 250, 300 x 600 and a rectangle. The fashion sale has two versions.</p>
+  </div>
+</section>
+<section class="sec wrap is-after">
   <div class="media-grid">
 <figure class="fig">
   <div class="media"><img src="assets/opt/ta-ban-fashion1.webp" alt="Fashion sale banners in three sizes, mint and pink" width="1348" height="648" decoding="async" loading="lazy" /></div>
@@ -132,7 +137,7 @@
 <script>
   // Line under the top bar once the page is scrolled
   (() => {
-    const top = document.getElementById('top');
+    const top = document.getElementById('bar');
     const on = () => top.classList.toggle('is-stuck', window.scrollY > 8);
     document.addEventListener('scroll', on, { passive: true }); on();
   })();
