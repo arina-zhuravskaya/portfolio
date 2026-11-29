@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kazki dla Dzivusi - Arina Zhuravskaya</title>
+<meta name="description" content="Kazki dla Dzivusi: identity, motion and audio for a Belarusian podcast for children." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="site.css" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="top-name" href="index.html">Arina Zhuravskaya</a>
+    <nav class="top-links" aria-label="Main">
+      <a href="index.html#work" aria-current="page">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="cv" href="assets/Arina_Zhuravskaya_CV.pdf">CV</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="case">
+  <header class="case-head wrap">
+    <a class="back" href="index.html#work">All work</a>
+    <div class="case-top">
+      <div>
+        <h1>Kazki dla Dzivusi</h1>
+        <p class="case-lead">A Belarusian podcast for children and their parents: classic fairy tales for a generation growing up outside Belarus.</p>
+      </div>
+      <dl class="meta">
+        <div><dt>Role</dt><dd>Co-creator: identity, motion, audio recording and editing</dd></div>
+        <div><dt>When</dt><dd>Nov 2024 - Jan 2025</dd></div>
+        <div><dt>Tools</dt><dd>After Effects, Premiere, Illustrator, Figma</dd></div>
+      </dl>
+    </div>
+  </header>
+<div class="wrap"><figure class="fig">
+  <div class="media"><img src="assets/opt/kd-posts.webp" alt="Six Instagram slides introducing the podcast and its characters" decoding="async" fetchpriority="high" /></div>
+  <figcaption>Instagram carousel, six slides. Figma.</figcaption>
+</figure></div>
+<section class="block wrap">
+  <h2>What I did</h2>
+  <div class="prose">
+    <p class="big">I co-created the show from the start: visual identity, characters, episode covers and animated intros.</p>
+    <p>I also recorded and edited the audio episodes: classic Belarusian fairy tales for children who grow up outside Belarus.</p>
+  </div>
+</section>
+<section class="block wrap">
+  <h2>The idea</h2>
+  <div class="prose">
+    <p class="big">Make Belarusian feel like home, not like homework.</p>
+    <p>Families in the diaspora are a quiet audience, and very little is made for them.</p>
+  </div>
+</section>
+<section class="sec wrap">
+  <div class="media-grid">
+<figure class="fig">
+  <div class="media"><video src="assets/opt/kd-intro.mp4" poster="assets/opt/kd-intro-poster.webp" aria-label="Animated intro of the podcast" style="aspect-ratio:770 / 480" data-autoplay muted loop playsinline preload="none"></video></div>
+  <figcaption>Animated intro for YouTube. After Effects, Premiere, Illustrator.</figcaption>
+</figure>
+<figure class="fig">
+  <div class="media"><img src="assets/opt/kd-youtube.webp" alt="The YouTube channel of the podcast on a laptop" decoding="async" loading="lazy" /></div>
+  <figcaption>YouTube channel mockup. Figma. <a href="https://www.youtube.com/@%D0%9A%D0%B0%D0%B7%D0%BA%D1%96%D0%94%D0%BB%D1%8F%D0%94%D0%B7%D1%96%D0%B2%D1%83%D1%81%D1%96/shorts" target="_blank" rel="noopener noreferrer">Open the channel</a></figcaption>
+</figure>
+<figure class="fig">
+  <div class="media"><img src="assets/opt/kd-poet.webp" alt="Two yellow Instagram slides with red and blue shapes" width="800" height="400" decoding="async" loading="lazy" /></div>
+  <figcaption>Instagram carousel about the poet Aliaksei Pysin, first two slides. Figma.</figcaption>
+</figure>
+<figure class="fig">
+  <div class="media is-pad"><img src="assets/opt/kd-pins-cut.webp" alt="Two pins with the podcast logo" decoding="async" loading="lazy" /></div>
+  <figcaption>Pins with the logo.</figcaption>
+</figure>
+  </div>
+</section>
+</main>
+<nav class="case-next" aria-label="More work">
+  <div class="wrap case-next-in">
+    <a class="prev" href="fack.html"><small>Previous</small><b>FACK e.V.</b></a>
+    <a class="next" href="zabiziapu.html"><small>Next</small><b>@zabiziapu</b></a>
+  </div>
+</nav>
+<footer class="contact" id="contact">
+  <div class="wrap contact-in">
+    <h2 class="h2">Get in touch</h2>
+    <a class="contact-mail" href="mailto:arizhuravskaya@gmail.com">arizhuravskaya@gmail.com</a>
+    <div class="contact-links">
+      <a href="https://www.linkedin.com/in/arina-zhurauskaya/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://www.behance.net/arinazhuravs1" target="_blank" rel="noopener noreferrer">Behance</a>
+      <a href="assets/Arina_Zhuravskaya_CV.pdf">CV (PDF)</a>
+      <a href="tel:+48572120478">+48 572 120 478</a>
+    </div>
+    <div class="foot">
+      <span>© 2026 Arina Zhuravskaya, Warsaw</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+<script>
+  // Line under the top bar once the page is scrolled
+  (() => {
+    const top = document.getElementById('top');
+    const on = () => top.classList.toggle('is-stuck', window.scrollY > 8);
+    document.addEventListener('scroll', on, { passive: true }); on();
+  })();
+  // Videos load and play only when they scroll into view
+  (() => {
+    const videos = document.querySelectorAll('video[data-autoplay]');
+    if (!videos.length || !('IntersectionObserver' in window)) return;
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (calm) { videos.forEach((v) => { v.controls = true; }); return; }
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => { if (en.isIntersecting) en.target.play().catch(() => {}); else en.target.pause(); });
+    }, { threshold: 0.35 });
+    videos.forEach((v) => io.observe(v));
+  })();
+</script>
+</body>
+</html>
