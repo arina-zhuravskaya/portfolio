@@ -356,3 +356,13 @@ figcaption a:hover, .prose a:hover { color: var(--accent); }
 /* Visuals that belong to the text block right above them */
 .after-block, .sec.is-after { margin-top: calc(-1 * clamp(12px, 3vw, 40px)); }
 .sec.is-after { padding-top: 0; }
+
+/* Daheim: one or two browser frames on a stage */
+.stage.is-one { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+.stage.is-one .browser { width: 100%; max-width: 820px; }
+.stage.is-one .browser .screen { aspect-ratio: 892 / 690; }
+.stage.is-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.stage.is-pair .browser { width: 100%; }
+.stage.is-pair .browser .screen { aspect-ratio: 4 / 3; }
+@media (max-width: 760px) { .stage.is-pair { grid-template-columns: minmax(0, 1fr); } }
+.browser.is-step .screen { aspect-ratio: 1 / 1; }
