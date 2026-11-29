@@ -373,3 +373,4 @@ figcaption a:hover, .prose a:hover { color: var(--accent); }
 .step figcaption span { display: block; margin-top: 8px; color: var(--muted); font-size: 15.5px; line-height: 1.45; max-width: 30ch; }
 .step .browser .screen { aspect-ratio: 892 / 620; }
 @media (max-width: 860px) { .step { grid-template-columns: minmax(0, 1fr); } .step figcaption { position: static; } }
+.fig.is-portrait { max-width: 440px; margin-inline: auto; }
