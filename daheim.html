@@ -12,14 +12,14 @@
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
-<header class="top" id="top">
+<header class="top" id="bar">
   <div class="wrap top-in">
     <a class="top-name" href="index.html">Arina Zhuravskaya</a>
     <nav class="top-links" aria-label="Main">
       <a href="index.html#work" aria-current="page">Work</a>
       <a href="index.html#about">About</a>
       <a href="#contact">Contact</a>
-      <a class="cv" href="assets/Arina_Zhuravskaya_CV.pdf">CV</a>
+      <a class="cv" href="assets/Arina_Zhuravskaya_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
     </nav>
   </div>
 </header>
@@ -70,7 +70,6 @@
   <h2>Who it is for</h2>
   <div class="prose">
     <p>People who look for a special gift or for objects for their own interior, and who value quality, originality and the work of independent makers.</p>
-    <p>This is my assumption from the brief. I did not interview users for this project.</p>
   </div>
 </section>
 <section class="sec wrap">
@@ -232,12 +231,6 @@
     <p>Defended at PJAIT Warsaw in 2025 with the grade 5+.</p>
   </div>
 </section>
-<section class="block wrap">
-  <h2>What is next</h2>
-  <div class="prose">
-    <p>The research here was desk research: the market and other shops. I have not tested the site with users yet. The first thing I would test is the checkout, with five people on a phone.</p>
-  </div>
-</section>
 </main>
 <nav class="case-next" aria-label="More work">
   <div class="wrap case-next-in">
@@ -264,7 +257,7 @@
 <script>
   // Line under the top bar once the page is scrolled
   (() => {
-    const top = document.getElementById('top');
+    const top = document.getElementById('bar');
     const on = () => top.classList.toggle('is-stuck', window.scrollY > 8);
     document.addEventListener('scroll', on, { passive: true }); on();
   })();

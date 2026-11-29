@@ -12,14 +12,14 @@
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
-<header class="top" id="top">
+<header class="top" id="bar">
   <div class="wrap top-in">
     <a class="top-name" href="index.html">Arina Zhuravskaya</a>
     <nav class="top-links" aria-label="Main">
       <a href="index.html#work" aria-current="page">Work</a>
       <a href="index.html#about">About</a>
       <a href="#contact">Contact</a>
-      <a class="cv" href="assets/Arina_Zhuravskaya_CV.pdf">CV</a>
+      <a class="cv" href="assets/Arina_Zhuravskaya_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
     </nav>
   </div>
 </header>
@@ -52,7 +52,7 @@
   </div>
 </section>
 <section class="sec wrap">
-  <div class="sec-head"><h2>Genetic diagnostics campaign</h2></div>
+  <div class="sec-head"><h2>Genetic diagnostics</h2><span class="kind">Public awareness campaign</span></div>
   <p class="sec-intro">A public series on breast cancer diagnostics for the Zwrotnik Raka platform: key visual, illustrations and social media graphics.</p>
   <div class="media-grid">
 <figure class="fig">
@@ -78,7 +78,7 @@
   </div>
 </section>
 <section class="sec wrap">
-  <div class="sec-head"><h2>Everest-HCC</h2></div>
+  <div class="sec-head"><h2>Everest-HCC</h2><span class="kind">Clinical trial identity</span></div>
   <p class="sec-intro">Logo and slide templates for a Phase III clinical trial in hepatocellular carcinoma.</p>
   <div class="media-grid is-logo">
 <figure class="fig">
@@ -92,7 +92,7 @@
   </div>
 </section>
 <section class="sec wrap">
-  <div class="sec-head"><h2>Ty kierujesz</h2></div>
+  <div class="sec-head"><h2>Ty kierujesz <span class="tr">("You are in the driver's seat")</span></h2><span class="kind">Campaign for physicians</span></div>
   <p class="sec-intro">Key visual, icon set and brand book for a campaign that encourages physicians to refer patients with severe asthma to biologic treatment.</p>
   <div class="media-grid is-logo">
 <figure class="fig">
@@ -110,7 +110,7 @@
   </div>
 </section>
 <section class="sec wrap">
-  <div class="sec-head"><h2>Videos made with AI</h2></div>
+  <div class="sec-head"><h2>Videos made with AI</h2><span class="kind">Internal video</span></div>
   <p class="sec-intro">A series of videos for an internal presentation on labour law. The people and the office are generated in Adobe Firefly.</p>
   <figure class="fig">
   <div class="media"><video src="assets/opt/az-labour.mp4" poster="assets/opt/az-labour-poster.webp" aria-label="AI-generated video of two people talking at a desk" style="aspect-ratio:960 / 538" data-autoplay muted loop playsinline preload="none"></video></div>
@@ -148,7 +148,7 @@
 <script>
   // Line under the top bar once the page is scrolled
   (() => {
-    const top = document.getElementById('top');
+    const top = document.getElementById('bar');
     const on = () => top.classList.toggle('is-stuck', window.scrollY > 8);
     document.addEventListener('scroll', on, { passive: true }); on();
   })();

@@ -12,14 +12,14 @@
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
-<header class="top" id="top">
+<header class="top" id="bar">
   <div class="wrap top-in">
     <a class="top-name" href="index.html">Arina Zhuravskaya</a>
     <nav class="top-links" aria-label="Main">
       <a href="index.html#work" aria-current="page">Work</a>
       <a href="index.html#about">About</a>
       <a href="#contact">Contact</a>
-      <a class="cv" href="assets/Arina_Zhuravskaya_CV.pdf">CV</a>
+      <a class="cv" href="assets/Arina_Zhuravskaya_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
     </nav>
   </div>
 </header>
@@ -29,7 +29,7 @@
     <div class="case-top">
       <div>
         <h1>Angel Trade</h1>
-        <p class="case-lead">More than three years of remote design work for an electronics distributor in Hong Kong: trade-show booths, an online store and a shared Figma library.</p>
+        <p class="case-lead">More than three years of remote design work for an electronics distributor in Hong Kong: trade-show booths, motion and print, later the online store and a shared Figma library.</p>
       </div>
       <dl class="meta">
         <div><dt>Role</dt><dd>Graphic Designer, then Junior Product Designer</dd></div>
@@ -53,7 +53,7 @@
   <h2>The problem</h2>
   <div class="prose">
     <p class="big">Every booth was designed from zero, and one booth took about a week.</p>
-    <p>On one show I started designing before the brief was final. The direction changed a few days before a fixed show date, and I had to redo the work. We made the deadline, but it was clear that the problem was the process, not this one booth.</p>
+    <p>On one show the direction changed a few days before a fixed show date, and the booth had to be redone. We made the deadline, but it was clear that the problem was the process, not this one booth.</p>
   </div>
 </section>
 <section class="block wrap">
@@ -70,8 +70,8 @@
   <div class="wrap result-in">
     <h2>Result</h2>
     <div>
-      <p class="shift"><span class="was">1 week</span><span class="arrow" aria-hidden="true">→</span><span>2 days</span></p>
-      <p>Booth design turnaround went from about one week to two days, around 70% faster. The team could spend the time on what was new for each show.</p>
+      <p class="shift"><span class="was">5 days</span><span class="arrow" aria-hidden="true">→</span><span>2 days</span></p>
+      <p>Booth design went from five working days to two: 2.5 times faster. The team could spend the time on what was new for each show.</p>
     </div>
   </div>
 </section>
@@ -94,13 +94,6 @@
   <div class="media is-43"><img src="assets/opt/at-magazine-ad.webp" alt="Two-page magazine ad in the ITC Malta 2025 catalogue" decoding="async" loading="lazy" /></div>
   <figcaption>Two-page ad for the ITC Malta 2025 exhibitor catalogue, with Spanish copy and a QR code for follow-up on WhatsApp.</figcaption>
 </figure>
-  </div>
-</section>
-<section class="block wrap">
-  <h2>Beyond the booths</h2>
-  <div class="prose">
-    <p class="big">Nobody had assigned the online store to me. I asked to work on it.</p>
-    <p>I started with product images, then refreshed the homepage and updated the brand guidelines. After that I was trusted with page templates for the store and UI components for a shared Figma library, and in August 2025 my title changed to Junior Product Designer.</p>
   </div>
 </section>
 </main>
@@ -129,7 +122,7 @@
 <script>
   // Line under the top bar once the page is scrolled
   (() => {
-    const top = document.getElementById('top');
+    const top = document.getElementById('bar');
     const on = () => top.classList.toggle('is-stuck', window.scrollY > 8);
     document.addEventListener('scroll', on, { passive: true }); on();
   })();
