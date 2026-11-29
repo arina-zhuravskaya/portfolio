@@ -232,7 +232,7 @@ figure.fig figcaption { margin-top: 10px; color: var(--muted); font-size: 14.5px
   gap: clamp(16px, 3vw, 44px); align-items: end;
 }
 .stage.is-sizes { grid-template-columns: minmax(0, 5fr) minmax(0, 3fr); align-items: start; justify-items: center; }
-.screen { overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; background: #fafafa; }
+.screen { overflow-y: auto; scrollbar-width: thin; background: #fafafa; }
 .screen img { width: 100%; }
 .browser { background: #fff; border: 1px solid #d9dce1; border-radius: 12px; overflow: hidden; box-shadow: 0 18px 40px -22px rgba(21, 23, 28, .35); }
 .browser-bar { display: flex; align-items: center; gap: 6px; padding: 9px 12px; background: #f7f8f9; border-bottom: 1px solid var(--line); }
@@ -335,3 +335,13 @@ figcaption a:hover, .prose a:hover { color: var(--accent); }
 .media.is-strip img { min-width: 860px; }
 .media-grid.is-covers { gap: clamp(10px, 1.4vw, 18px); }
 @media (max-width: 860px) { .media-grid.cols-3.is-covers { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Home: project cards answer the pointer and keyboard focus */
+.card-media { position: relative; }
+.card-media img { transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
+.card-media::after { content: "View case"; position: absolute; left: 14px; bottom: 14px; padding: 8px 14px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 14px; line-height: 1.2; font-weight: 500; opacity: 0; transform: translateY(6px); transition: opacity .2s ease, transform .2s ease; pointer-events: none; }
+.card:hover .card-media::after, .card:focus-visible .card-media::after { opacity: 1; transform: none; }
+.card:hover .card-media img, .card:focus-visible .card-media img { transform: scale(1.03); }
+.card:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; border-radius: var(--radius); }
+.card:focus-visible h3 { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1.5px; }
+@media (prefers-reduced-motion: reduce) { .card-media img, .card-media::after { transition: none; } .card:hover .card-media img, .card:focus-visible .card-media img { transform: none; } }
